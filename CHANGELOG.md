@@ -2,6 +2,13 @@
 
 All notable changes to NOX will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- Repository renamed from `nox-theme` to `nox-graphite`, matching the extension identifier. Old links redirect.
+- Added a brand notice, the NOX copyright line next to the original Moonlight notice, and a packaging check in CI.
+
 ## [1.0.2]
 
 ### Changed

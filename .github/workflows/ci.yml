@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Validate theme JSON
+        run: node -e "JSON.parse(require('fs').readFileSync('themes/nox-color-theme.json','utf8'))"
+      - name: Package extension
+        run: npx --yes @vscode/vsce@3 package --out nox-graphite.vsix

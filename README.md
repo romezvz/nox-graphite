@@ -1,26 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/icon.png" width="100" alt="NOX Logo" />
+  <img src="https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/icon.png" width="100" alt="NOX Logo" />
 </p>
 
 <h1 align="center">NOX — Graphite</h1>
 
 <p align="center">
   <strong>Minimal interface. Expressive syntax.</strong>
-</p>
-
-<p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite">
-    <img src="https://img.shields.io/visual-studio-marketplace/v/romezvz.nox-graphite?style=flat-square&color=181C22&label=version" alt="Version" />
-  </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite">
-    <img src="https://img.shields.io/visual-studio-marketplace/i/romezvz.nox-graphite?style=flat-square&color=181C22" alt="Installs" />
-  </a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite">
-    <img src="https://img.shields.io/visual-studio-marketplace/r/romezvz.nox-graphite?style=flat-square&color=181C22" alt="Rating" />
-  </a>
-  <a href="https://github.com/romezvz/nox-theme/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-181C22?style=flat-square" alt="License" />
-  </a>
 </p>
 
 <p align="center">
@@ -31,14 +16,14 @@
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite"><strong>Install from Marketplace</strong></a>
   ·
-  <a href="https://github.com/romezvz/nox-theme/releases/latest">Download VSIX</a>
+  <a href="https://github.com/romezvz/nox-graphite/releases/latest">Download VSIX</a>
   ·
-  <a href="https://github.com/romezvz/nox-theme/issues">Report an issue</a>
+  <a href="https://github.com/romezvz/nox-graphite/issues">Report an issue</a>
 </p>
 
 ---
 
-![NOX Preview](https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/screenshots/preview.png)
+![NOX Preview](https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/screenshots/preview.png)
 
 ## Philosophy
 
@@ -78,19 +63,19 @@ unnecessary visual noise while preserving the personality of your code.
 
 ### TypeScript
 
-![TypeScript](https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/screenshots/typescript.png)
+![TypeScript](https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/screenshots/typescript.png)
 
 ### HTML
 
-![HTML](https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/screenshots/html.png)
+![HTML](https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/screenshots/html.png)
 
 ### SCSS
 
-![SCSS](https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/screenshots/scss.png)
+![SCSS](https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/screenshots/scss.png)
 
 ### Workbench
 
-![Workbench](https://raw.githubusercontent.com/romezvz/nox-theme/main/assets/screenshots/workbench.png)
+![Workbench](https://raw.githubusercontent.com/romezvz/nox-graphite/main/assets/screenshots/workbench.png)
 
 ## Installation
 
@@ -112,7 +97,7 @@ code --install-extension romezvz.nox-graphite
 
 ### Manual installation
 
-1. Download the latest `.vsix` package from [GitHub Releases](https://github.com/romezvz/nox-theme/releases/latest).
+1. Download the latest `.vsix` package from [GitHub Releases](https://github.com/romezvz/nox-graphite/releases/latest).
 2. Open the Command Palette (`Ctrl + Shift + P`).
 3. Select `Extensions: Install from VSIX...`.
 4. Select the downloaded package.
@@ -124,19 +109,19 @@ For the complete NOX experience, we recommend:
 
 - [Symbols](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.symbols) file icon theme.
 - A programming font with italic support.
-- The optional [visual settings preset](https://github.com/romezvz/nox-theme/blob/main/presets/settings.visual.json).
+- The optional [visual settings preset](https://github.com/romezvz/nox-graphite/blob/main/presets/settings.visual.json).
 
 The theme works independently without these recommendations.
 
 ## Changelog
 
-See the [CHANGELOG](https://github.com/romezvz/nox-theme/blob/main/CHANGELOG.md) for release history and updates.
+See the [CHANGELOG](https://github.com/romezvz/nox-graphite/blob/main/CHANGELOG.md) for release history and updates.
 
 ## Feedback
 
 Suggestions, improvements and bug reports are welcome.
 
-Please use [GitHub Issues](https://github.com/romezvz/nox-theme/issues) to share your feedback.
+Please use [GitHub Issues](https://github.com/romezvz/nox-graphite/issues) to share your feedback.
 
 If you enjoy using NOX, consider leaving a rating on
 [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=romezvz.nox-graphite&ssr=false#review-details).
@@ -149,7 +134,7 @@ a redesigned workbench interface and an independent visual identity.
 
 ## License
 
-Released under the [MIT License](https://github.com/romezvz/nox-theme/blob/main/LICENSE).
+Released under the [MIT License](https://github.com/romezvz/nox-graphite/blob/main/LICENSE), which keeps the original Moonlight copyright notice alongside NOX's. The NOX name, logo and icon are not covered by the license: see [BRAND.md](https://github.com/romezvz/nox-graphite/blob/main/BRAND.md).
 
 ---
 
@@ -157,4 +142,6 @@ Released under the [MIT License](https://github.com/romezvz/nox-theme/blob/main/
   <strong>NOX</strong>
   <br />
   Less noise. More focus.
+  <br />
+  <sub>Built by <a href="https://romezvz.com">ROMEZVZ</a> · see also <a href="https://github.com/romezvz/proof">PROOF</a>, <a href="https://github.com/romezvz/axis">AXIS</a> and <a href="https://github.com/romezvz/lore">LORE</a>.</sub>
 </p>

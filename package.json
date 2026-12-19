@@ -12,11 +12,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/romezvz/nox-theme.git"
+    "url": "https://github.com/romezvz/nox-graphite.git"
   },
-  "homepage": "https://github.com/romezvz/nox-theme#readme",
+  "homepage": "https://github.com/romezvz/nox-graphite#readme",
   "bugs": {
-    "url": "https://github.com/romezvz/nox-theme/issues"
+    "url": "https://github.com/romezvz/nox-graphite/issues"
   },
   "engines": {
     "vscode": "^1.90.0"
