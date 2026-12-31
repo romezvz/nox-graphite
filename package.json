@@ -2,7 +2,7 @@
   "name": "nox-graphite",
   "displayName": "NOX — Graphite",
   "description": "Minimal interface. Expressive syntax.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "romezvz",
   "license": "MIT",
   "icon": "assets/icon.png",

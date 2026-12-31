@@ -2,12 +2,20 @@
 
 All notable changes to NOX will be documented in this file.
 
-## [Unreleased]
+## [1.0.3]
 
 ### Changed
 
 - Repository renamed from `nox-theme` to `nox-graphite`, matching the extension identifier. Old links redirect.
 - Added a brand notice, the NOX copyright line next to the original Moonlight notice, and a packaging check in CI.
+
+### Removed
+
+- Marketplace badges from the README. The badge service was retired and they no longer loaded.
+
+### Unchanged
+
+- Theme colors, syntax highlighting and theme label.
 
 ## [1.0.2]
 
